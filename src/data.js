@@ -81,8 +81,10 @@ export const SKILLS = [
   { name:"NestJS",        pct:83, cat:"Backend",      g:"▲" },
   { name:"REST APIs",     pct:93, cat:"Backend",      g:"⇌" },
   { name:"MongoDB",       pct:87, cat:"Database",     g:"◉" },
-  { name:"PostgreSQL", pct:85, cat:"Database", g:"◎" },
+  { name:"PostgreSQL",    pct:85, cat:"Database",     g:"◎" },
   { name:"Git & GitHub",  pct:92, cat:"DevOps",       g:"⑂" },
+  {name:"CI/CD Pipeline", pct:92, cat:"DevOps",      g:"⑂"},
+  {name:"AWS",            pct:80, cat:"DevOps",      g:"⑂"}
 ];
 
 export const T = {
