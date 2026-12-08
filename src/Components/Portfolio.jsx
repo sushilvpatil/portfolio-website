@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { EXP, PROJECTS, SKILLS, ROLES, SOCIALS, STATS } from "../data";
-import pdf from './Pdf/Sushil_Patil_Resume_UP.pdf';
+import pdf from './Sushil_Patil_UP_Resume.pdf';
 import {
   Sun, Moon, Menu, X, MapPin, Briefcase, Zap, Mail,
   Github, Linkedin, ExternalLink, ArrowRight, Download,
