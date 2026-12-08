@@ -109,7 +109,7 @@ export const T = {
 };
 
 /* ─── DATA ───────────────────────────────────────────────── */
-export const ROLES = ["Fullstack Developer","MERN Specialist","System Architect","UI Craftsman","Backend Engineer"];
+export const ROLES = ["Fullstack Developer","Frontend Engineer","System Architect","UI Craftsman","Backend Engineer"];
 
 
 export const SOCIALS = [
