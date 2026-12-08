@@ -436,8 +436,7 @@ export default function Portfolio() {
             <p className="he4" style={{ fontFamily:SANS, fontSize:isMob?"15px":"18px",
               color:c.textSoft, lineHeight:1.85,
               maxWidth:"520px", margin:"0 auto 36px", padding:"0 4px" }}>
-              Engineering large-scale enterprise apps with the MERN stack. Expert in
-              microfrontend architecture, system design & high-performance web solutions.
+              Building scalable, enterprise-grade full-stack applications using React, Node.js, Express.js, and PostgreSQL. Experienced in microfrontend architecture, system design, REST API development, and building high-performance web solutions.
             </p>
 
             <div className="he5 hero-btns" style={{ display:"flex", gap:"10px",
@@ -494,8 +493,8 @@ export default function Portfolio() {
           </Reveal>
           <div className="about-grid">
             <Reveal delay={80}>
-              {["I'm a Fullstack Developer with 2+ years of experience building large-scale enterprise applications. My core stack is MERN, and I specialise in scalable microfrontend architectures.",
-                "Deep expertise in Next.js, NestJS, React Query, Redux, system design, and databases including MongoDB & MySQL.",
+              {["I'm a Fullstack Developer with 2 years and 8 months of experience building large-scale enterprise applications. My core stack is MERN, and I specialise in scalable microfrontend architectures.",
+                "Deep expertise in Next.js, NestJS, React Query, Redux, system design, and databases including MongoDB &  PostgreSQL.",
                 "I care about clean architecture, developer experience, and shipping products that perform flawlessly at scale.",
               ].map((p,i)=>(
                 <p key={i} style={{ fontFamily:SANS, fontSize:isMob?"15px":"17px",
