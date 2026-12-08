@@ -512,7 +512,7 @@ export default function Portfolio() {
                 {[
                   ["Location","Pune, India",           <MapPin    size={17} strokeWidth={1.8} color={c.primary}/>],
                   ["Role",    "Fullstack Developer",    <Briefcase size={17} strokeWidth={1.8} color={c.primary}/>],
-                  ["Stack",   "MERN + Next.js + PostgreSQL + NestJS",<Zap      size={17} strokeWidth={1.8} color={c.primary}/>],
+                  ["Stack",   "MERN + PostgreSQL + Next.js + NestJS",<Zap      size={17} strokeWidth={1.8} color={c.primary}/>],
                   ["Email",   "sushilpatil562@gmail.com",<Mail    size={17} strokeWidth={1.8} color={c.primary}/>],
                   ["Status",  "Open to Opportunities",
                     <span style={{ width:10, height:10, borderRadius:"50%", background:"#22c55e",
