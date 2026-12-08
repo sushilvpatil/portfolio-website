@@ -119,7 +119,7 @@ export const SOCIALS = [
 ];
 
 export const STATS = [
-  { n:2,  s:"+", l:"Years Exp" },
+  { n:2.8,  s:"+", l:"Years Exp" },
   { n:7, s:"+", l:"Projects"  },
   { n:3,  s:"+", l:"Enterprise Apps" },
   { n:10, s:"+", l:"Technologies" },
