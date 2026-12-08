@@ -1,14 +1,34 @@
-export const EXP=[
-  { id:1, role:"Software Developer", org:"Senwell Group Pvt. Ltd.",
-    loc:"Pune, India", type:"Full-time",
-    desc:"MERN-stack applications, architected microfrontend systems, and owned end-to-end feature delivery for large-scale production products.",
-    tech:["React","Next.js","Node.js","MongoDB","TypeScript"] },
-  { id:2, role:"Associate Software Engineer", org:"Sculptsoft Pvt. Ltd.",
-    loc:"Ahmedabad, India", type:"Full-time",
-    desc:"Built responsive web apps and RESTful APIs, collaborated in agile teams, and delivered feature-rich client products on schedule.",
-    tech:["React","JavaScript","Tailwind","React Query",".Net"] },
-  
+
+export const EXP = [
+  {
+    id: 1,
+    role: "Software Developer",
+    org: "Prospect Precise ITES LLP",
+    loc: "Pune, India",
+    type: "Full-time",
+    desc: "Developing scalable full-stack web applications using React.js, Node.js, and Express.js. Building RESTful APIs, integrating PostgreSQL databases, implementing backend business logic, and delivering responsive, high-performance solutions.",
+    tech: ["React.js", "Node.js", "Express.js", "PostgreSQL", "TypeScript"]
+  },
+  {
+    id: 2,
+    role: "Software Developer",
+    org: "Senwell Group Pvt. Ltd.",
+    loc: "Pune, India",
+    type: "Full-time",
+    desc: "MERN-stack applications, architected microfrontend systems, and owned end-to-end feature delivery for large-scale production products.",
+    tech: ["React", "Next.js", "Node.js", "MongoDB", "TypeScript"]
+  },
+  {
+    id: 3,
+    role: "Associate Software Engineer",
+    org: "Sculptsoft Pvt. Ltd.",
+    loc: "Ahmedabad, India",
+    type: "Full-time",
+    desc: "Built responsive web apps and RESTful APIs, collaborated in agile teams, and delivered feature-rich client products on schedule.",
+    tech: ["React", "JavaScript", "Tailwind", "React Query", ".NET"]
+  }
 ];
+
 
 export const IMAGES = {
     "boyWithLaptop": "/assets/Boy_With_Laptop.png"
@@ -61,7 +81,7 @@ export const SKILLS = [
   { name:"NestJS",        pct:83, cat:"Backend",      g:"▲" },
   { name:"REST APIs",     pct:93, cat:"Backend",      g:"⇌" },
   { name:"MongoDB",       pct:87, cat:"Database",     g:"◉" },
-  { name:"MySQL",         pct:85, cat:"Database",     g:"◎" },
+  { name:"PostgreSQL", pct:85, cat:"Database", g:"◎" },
   { name:"Git & GitHub",  pct:92, cat:"DevOps",       g:"⑂" },
 ];
 
